@@ -5,25 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="csrf-token" content="{{ csrf_token() }}">
   <title>Food Code — Рабочая область</title>
-  <link rel="stylesheet" href="{{ asset ('resources/css/lishnee.css') }}">
-  <link rel="stylesheet" href="{{ asset ('resources/css/workspace.css') }}">
-  <script src="{{ asset('resources/js/workspace.js') }}" defer></script>
+  <link rel="stylesheet" href="{{ asset ('css/lishnee.css') }}">
+  <link rel="stylesheet" href="{{ asset ('css/workspace.css') }}">
+  <script src="{{ asset('js/workspace.js') }}" defer></script>
 </head>
 <body>
   
   <div class="decorative-leaf decorative-leaf-top-left">
-    <img src="resources/images/vegetables-left-up.png" alt="Decorative leaf top left">
+    <img src="{{ asset('images/vegetables-left-up.png') }}" alt="Decorative leaf top left">
   </div>
 
   <div class="decorative-leaf decorative-leaf-top-right">
-    <img src="resources/images/vegetables-right-up.png" alt="Decorative leaf top right">
+    <img src="{{ asset('images/vegetables-right-up.png') }}" alt="Decorative leaf top right">
   </div>
 
   <div class="container">
 
     <header class="header">
       <div class="logo">
-        <img src="resources/images/logo.png" alt="Food Code" class="logo-img" />
+        <img src="{{ asset('images/logo.png') }}" alt="Food Code" class="logo-img" />
       </div>
     </header>
 
@@ -32,7 +32,7 @@
       <button class="add-recipe-btn">Добавить рецепт</button>
       <div class="user-menu">
         <div class="user-icon">
-          <img src="resources/images/icon.svg" alt="Профиль" />
+          <img src="{{ asset('images/icon.svg') }}" alt="Профиль" />
         </div>
         <div class="user-dropdown">
           <button class="logout-btn">Выйти</button>
@@ -44,7 +44,7 @@
       <div class="recipe-modal">
 
         <button class="close-button">
-          <img src="resources/images/close.svg" alt="Закрыть" />
+          <img src="{{ asset('images/close.svg') }}" alt="Закрыть" />
         </button>
 
         <h2 class="modal-title">Создание рецепта</h2>
@@ -98,7 +98,7 @@
       <aside class="sidebar">
         <button class="filter-button">
           <span>Фильтр</span>
-          <img src="resources/images/Filter.png" alt="filter" />
+          <img src="{{ asset('images/Filter.png') }}" alt="filter" />
         </button>
 
         <div class="filter-section hidden">
@@ -106,7 +106,7 @@
           <div class="filter-group">
             <div class="filter-header">
               <h3>Категория</h3>
-              <img src="resources/images/arrow-down.png" alt="arrow" />
+              <img src="{{ asset('images/arrow-down.png') }}" alt="arrow" />
             </div>
 
             <div class="filter-content">
@@ -138,7 +138,7 @@
           <div class="filter-group">
             <div class="filter-header">
               <h3>Калорийность</h3>
-              <img src="resources/images/arrow-down.png" alt="arrow" />
+              <img src="{{ asset('images/arrow-down.png') }}" alt="arrow" />
             </div>
 
             <div class="filter-content">
@@ -165,7 +165,7 @@
             <span class="sort-label">Сортировка:</span>
             <div class="dropdown">
               <span>Сначала новые</span>
-              <img src="resources/images/arrow-down.png" alt="arrow" />
+              <img src="{{ asset('images/arrow-down.png') }}" alt="arrow" />
               <ul class="dropdown-menu">
                 <li data-sort="date-desc">Сначала новые</li>
                 <li data-sort="date-asc">Сначала старые</li>
@@ -178,7 +178,7 @@
 
           <div class="search-section">
             <div class="search-input">
-              <img src="resources/images/Search.png" alt="search" />
+              <img src="{{ asset('images/Search.png') }}" alt="search" />
               <input type="text" placeholder="Поиск" />
             </div>
             <button class="search-button">Найти</button>
@@ -191,19 +191,19 @@
   </div>
 
   <div class="decorative-leaf decorative-leaf-left">
-    <img src="resources/images/leaf-left.png" alt="Decorative leaf" />
+    <img src="{{ asset('images/leaf-left.png') }}" alt="Decorative leaf" />
   </div>
   <div class="decorative-leaf decorative-leaf-bottom">
-    <img src="resources/images/leaf-bottom.png" alt="Decorative leaf" />
+    <img src="{{ asset('images/leaf-bottom.png') }}" alt="Decorative leaf" />
   </div>
   
   <div class="recipe-view-overlay hidden">
   <div class="recipe-view-modal">
-    <button class="close-button"><img src="resources/images/close.svg" alt="Закрыть"></button>
+    <button class="close-button"><img src="{{ asset('images/close.svg') }}" alt="Закрыть"></button>
 
     <div class="recipe-view-content">
       <div class="recipe-main">
-        <img class="recipe-view-image" src="resources/images/default-dish.png" alt="">
+        <img class="recipe-view-image" src="{{ asset('images/default-dish.png') }}" alt="">
         <h2 class="recipe-view-title"></h2>
 
         <div class="recipe-meta">
@@ -228,10 +228,10 @@
   </div>
 
   <button class="nav-arrow prev-arrow">
-    <img src="resources/images/arrow-left.svg" alt="Предыдущий">
+    <img src="{{ asset('images/arrow-left.svg') }}" alt="Предыдущий">
   </button>
   <button class="nav-arrow next-arrow">
-    <img src="resources/images/arrow-right.svg" alt="Следующий">
+    <img src="{{ asset('images/arrow-right.svg') }}" alt="Следующий">
   </button>
 </div>
 

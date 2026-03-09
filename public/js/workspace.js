@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const addStepBtn = modal.querySelector(".add-step-btn");
 
   const recipeList = document.querySelector(".recipe-list");
-  const defaultImage = "resources/images/default-recipe.jpg";
+  const defaultImage = "/images/default-recipe.jpg";
 
   const viewOverlay = document.querySelector(".recipe-view-overlay");
   const viewModal = document.querySelector(".recipe-view-modal");
@@ -240,18 +240,19 @@ saveBtn.addEventListener("click", async (e) => {
       card.className = "recipe-card";
 
     let imgSrc = defaultImage;
-          if (r.image) {
-            if (!r.image.startsWith('data:') && !r.image.startsWith('http')) {
-              imgSrc = `${window.location.origin}/public/storage/${r.image}`;
-            } else {
-              imgSrc = r.image;
-            }
-          }
+    if (r.image) {
+        if (!r.image.startsWith('data:') && !r.image.startsWith('http')) {
+            imgSrc = `/storage/${r.image}`; 
+        } 
+        else {
+            imgSrc = r.image;
+        }
+    }
 
       card.innerHTML = `
         <div class="card-actions">
-          <button class="card-btn edit-btn"><img src="resources/images/edit.svg" /></button>
-          <button class="card-btn delete-btn"><img src="resources/images/delete.svg" /></button>
+          <button class="card-btn edit-btn"><img src="/images/edit.svg" /></button>
+          <button class="card-btn delete-btn"><img src="/images/delete.svg" /></button>
         </div>
 
         <img class="recipe-image" src="${imgSrc}" alt="${r.name}">

@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equin="X-UA-Compatible" content="ie=edge">
     <title>FOODCODE - Личная библиотека домашних рецептов</title>
-    <link rel="stylesheet" href="{{ asset ('resources/css/lishnee.css') }}">
-    <link rel="stylesheet" href="{{ asset ('resources/css/main.css') }}">
-    <script src="{{ asset ('resources/main.js') }}" defer></script>
+    <link rel="stylesheet" href="{{ asset ('css/lishnee.css') }}">
+    <link rel="stylesheet" href="{{ asset ('css/main.css') }}">
+    <script src="{{ asset ('main.js') }}" defer></script>
 </head>
 <body>
     <header class="header">
         <div class="container">
-            <img src="resources/images/logo.png" alt="FOODCODE" class="logo">
+            <img src="{{ asset('images/logo.png') }}" alt="FOODCODE" class="logo">
         </div>
     </header>
 
@@ -25,7 +25,7 @@
                     <p class="hero-description">Ваше личное пространство для тех рецептов, что готовите с душой и собираете для самых близких.</p>
                     <a href="/reg"><button class="btn-primary">
                         Начать работу
-                        <img src="resources/images/arrow-right.png" alt="Стрелка">
+                        <img src="{{ asset('images/arrow-right.png') }}" alt="Стрелка">
                     </button></a>
                 </div>
             </div>
@@ -36,7 +36,7 @@
         <div class="container">
             <div class="cards-grid">
                 <div class="card">
-                    <img src="resources/images/card1.png" alt="Быстрота и доступность" class="card-bg">
+                    <img src="{{ asset('images/card1.png') }}" alt="Быстрота и доступность" class="card-bg">
                     <div class="card-content">
                         <p class="card-label">ДЛЯ ПОЛЬЗОВАТЕЛЕЙ</p>
                         <h2 class="card-title">Быстрота и доступность</h2>
@@ -44,7 +44,7 @@
                 </div>
 
                 <div class="card">
-                    <img src="resources/images/card2.png" alt="Фильтрация и поиск" class="card-bg">
+                    <img src="{{ asset('images/card2.png') }}" alt="Фильтрация и поиск" class="card-bg">
                     <div class="card-content">
                         <p class="card-label">УДОБСТВО</p>
                         <h2 class="card-title">Фильтрация</h2>
@@ -53,7 +53,7 @@
                 </div>
 
                 <div class="card">
-                    <img src="resources/images/card3.png" alt="Расчёт калорий" class="card-bg">
+                    <img src="{{ asset('images/card3.png') }}" alt="Расчёт калорий" class="card-bg">
                     <div class="card-content card-content-dark">
                         <p class="card-label">ПРЕИМУЩЕСТВА</p>
                         <h2 class="card-title">Расчёт калорий</h2>
@@ -65,10 +65,10 @@
 
     <footer class="footer">
         <div class="footer-decoration footer-decoration-left">
-            <img src="resources/images/vegetables-left.png" alt="">
+            <img src="{{ asset('images/vegetables-left.png') }}" alt="">
         </div>
         <div class="footer-decoration footer-decoration-right">
-            <img src="resources/images/vegetables-right.png" alt="">
+            <img src="{{ asset('images/vegetables-right.png') }}" alt="">
         </div>
         <div class="container">
             <div class="footer-line"></div>

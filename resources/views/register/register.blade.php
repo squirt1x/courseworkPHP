@@ -4,16 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Регистрация / Вход</title>
-  <link rel="stylesheet" href="{{ asset('resources/css/lishnee.css') }}">
-  <link rel="stylesheet" href="{{ asset('resources/css/register.css') }}">
-  <script src="{{ asset('resources/js/register.js') }}" defer></script>
+  <link rel="stylesheet" href="{{ asset('css/lishnee.css') }}">
+  <link rel="stylesheet" href="{{ asset('css/register.css') }}">
+  <script src="{{ asset('js/register.js') }}" defer></script>
 </head>
 <body data-mode="{{ session('mode', 'register') }}">
   <div class="auth-bg">
     <div class="auth-card">
 
       <a href="/"><button class="close-button" type="button">
-        <img src="resources/images/close.svg" alt="Закрыть" />
+        <img src="{{ asset('images/close.svg') }}" alt="Закрыть" />
       </button></a>
 
       <div class="auth-header">
@@ -52,7 +52,7 @@
             required
           />
           <button type="button" class="eye-button" aria-label="Показать пароль">
-            <img src="resources/images/eye.svg" alt="Показать/скрыть пароль" />
+            <img src="{{ asset('images/eye.svg') }}" alt="Показать/скрыть пароль" />
           </button>
         </div>
 
